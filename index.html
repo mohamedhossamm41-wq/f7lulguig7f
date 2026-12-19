@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>EGYPT 2035 AI | مصر تصنع المستقبل</title>
+<style>
+:root{--navy:#071426;--navy2:#102640;--gold:#d8b45a;--blue:#1d5b86;--paper:#f3f6fa;--ink:#17283b;--muted:#9fb0c4}
+*{box-sizing:border-box}body{margin:0;font-family:Tahoma,Arial,sans-serif;background:var(--paper);color:var(--ink)}
+header{background:linear-gradient(120deg,#061120,#153451);color:white;padding:24px 5%;border-bottom:3px solid var(--gold)}
+.brand{display:flex;align-items:center;gap:14px}.mark{width:48px;height:48px;border:2px solid var(--gold);border-radius:14px;display:grid;place-items:center;color:var(--gold);font-weight:bold;font-size:22px}
+h1{font-size:clamp(22px,4vw,34px);margin:0 0 7px}.tagline{color:#d8e1eb;margin:0;font-size:14px}
+.layout{display:grid;grid-template-columns:245px 1fr;gap:20px;max-width:1400px;margin:22px auto;padding:0 18px}
+aside,.panel,.stat{background:white;border:1px solid #e1e7ee;border-radius:15px;box-shadow:0 8px 24px #142b4310}
+aside{padding:16px;height:max-content}aside h3{margin:4px 8px 14px;color:#7d8b9a;font-size:13px}
+nav button{width:100%;text-align:right;border:0;background:transparent;padding:13px 12px;border-radius:9px;color:#34485e;font-size:14px;cursor:pointer;margin:3px 0}
+nav button.active,nav button:hover{background:#edf3f8;color:#0b3558;font-weight:bold}
+main{min-width:0}.welcome{background:linear-gradient(120deg,#102640,#1c4c70);color:white;border-radius:15px;padding:22px;margin-bottom:17px}
+.welcome h2{margin:0 0 8px;color:#f1d27f}.welcome p{margin:0;color:#dce6ef;line-height:1.8}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;margin-bottom:17px}.stat{padding:17px}.stat small{color:#7d8b9a}.stat strong{display:block;font-size:25px;margin-top:7px;color:#123b5c}
+.panel{padding:20px;margin-bottom:17px}.panel h2{margin:0 0 15px;font-size:19px;color:#153b5b}
+.controls{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:15px}
+label{font-size:14px;font-weight:bold;display:block;margin-bottom:8px}select,input[type=range]{width:100%}select{padding:11px;border:1px solid #cbd6e1;border-radius:8px;background:white;font:inherit}
+input[type=range]{accent-color:#b68e32}button.primary{background:var(--navy2);color:white;border:0;border-radius:9px;padding:12px 20px;font:inherit;cursor:pointer;margin-top:17px}
+button.primary:hover{background:#1d527a}.result{margin-top:16px;padding:16px;background:#f1f6fa;border-right:4px solid var(--gold);border-radius:9px;line-height:1.8}
+.note{font-size:12px;color:#68798a;line-height:1.8}.bar{height:11px;background:#e3eaf0;border-radius:20px;overflow:hidden;margin-top:8px}.bar span{display:block;height:100%;background:linear-gradient(90deg,#1d5b86,#d8b45a);width:0;transition:width .4s}
+footer{text-align:center;color:#748394;font-size:12px;padding:20px}
+.hidden{display:none}
+@media(max-width:760px){.layout{grid-template-columns:1fr}.stats{grid-template-columns:1fr}.controls{grid-template-columns:1fr}aside{padding:10px}nav{display:grid;grid-template-columns:repeat(2,1fr)}nav button{text-align:center;font-size:12px}.welcome{padding:18px}}
+</style>
+</head>
+<body>
+<header><div class="brand"><div class="mark">35</div><div><h1>EGYPT 2035 AI</h1><p class="tagline">مصر تصنع المستقبل — نحلل واقعنا، نحاكي مستقبلنا، ونصنع تنمية أفضل لمصر</p></div></div></header>
+<div class="layout">
+<aside><h3>لوحة المشروع</h3><nav>
+<button class="active" data-target="home">الرئيسية</button>
+<button data-target="simulator">محاكي التنمية</button>
+<button data-target="sectors">قطاعات التنمية</button>
+<button data-target="about">عن المشروع</button>
+</nav></aside>
+<main>
+<section id="home">
+<div class="welcome"><h2>من الإسماعيلية تبدأ الرؤية</h2><p>منصة تجريبية تستخدم المحاكاة التفاعلية لاستكشاف أثر قرارات التنمية، كنموذج أولي قابل للتطوير ليشمل محافظات مصر.</p></div>
+<div class="stats">
+<div class="stat"><small>نطاق النموذج الحالي</small><strong>الإسماعيلية</strong></div>
+<div class="stat"><small>قطاعات المحاكاة</small><strong>4 قطاعات</strong></div>
+<div class="stat"><small>رؤية المشروع</small><strong>مصر 2035</strong></div>
+</div>
+<div class="panel"><h2>ابدأ تجربة المحاكاة</h2><p>اختبر كيف يمكن أن يؤثر مستوى التدخل التنموي في قطاع معين على مؤشر التحسن الافتراضي.</p><button class="primary" onclick="showSection('simulator')">افتح محاكي التنمية</button></div>
+</section>
+<section id="simulator" class="hidden">
+<div class="panel"><h2>Future Simulator | محاكي التنمية</h2>
+<div class="controls">
+<div><label for="sector">اختر قطاع التنمية</label><select id="sector"><option value="water">المياه والري</option><option value="energy">الطاقة المتجددة</option><option value="transport">النقل والطرق</option><option value="waste">إدارة المخلفات وإعادة التدوير</option></select></div>
+<div><label for="scenario">نوع السيناريو</label><select id="scenario"><option value="cautious">متحفظ</option><option value="balanced" selected>متوازن</option><option value="ambitious">طموح</option></select></div>
+<div style="grid-column:1/-1"><label for="level">مستوى التدخل: <span id="levelValue">50</span>%</label><input id="level" type="range" min="0" max="100" value="50"></div>
+</div>
+<button class="primary" id="runSimulation">تشغيل المحاكاة</button>
+<div class="result" id="result" aria-live="polite">اختر القطاع والسيناريو ثم اضغط «تشغيل المحاكاة» لعرض النتيجة.</div>
+<p class="note">تنبيه منهجي: النتائج المعروضة تعليمية وافتراضية، وليست بيانات حكومية أو توقعات مؤكدة. يجب استبدال معاملات النموذج ببيانات موثقة قبل استخدامه في تحليل واقعي.</p>
+</div>
+</section>
+<section id="sectors" class="hidden"><div class="panel"><h2>قطاعات التنمية المقترحة</h2><ul><li>المياه والري وترشيد الاستهلاك.</li><li>الطاقة المتجددة وكفاءة الطاقة.</li><li>النقل والطرق والربط بين المناطق.</li><li>إدارة المخلفات وإعادة التدوير.</li></ul><p class="note">يمكن توسيع النموذج لاحقاً ليشمل الزراعة والصناعة والصحة والتعليم والخدمات العامة.</p></div></section>
+<section id="about" class="hidden"><div class="panel"><h2>عن EGYPT 2035 AI</h2><p>مشروع طلابي تجريبي يهدف إلى توظيف الذكاء الاصطناعي ومبادئ تحليل البيانات والمحاكاة التفاعلية في عرض تحديات التنمية واقتراح سيناريوهات قابلة للمناقشة.</p><p><b>نقطة البداية:</b> محافظة الإسماعيلية كنموذج أولي، مع تصميم قابل للتوسع إلى باقي محافظات مصر.</p><p class="note">هذه النسخة تستخدم معادلة مبسطة لأغراض العرض والتعلم فقط، ولا تدّعي أنها نظام ذكاء اصطناعي مدرّب أو مصدر رسمي للمعلومات.</p></div></section>
+</main></div>
+<footer>EGYPT 2035 AI — نموذج أولي تعليمي قابل للتطوير</footer>
+<script>
+const factors={water:{name:"المياه والري",base:0.42},energy:{name:"الطاقة المتجددة",base:0.55},transport:{name:"النقل والطرق",base:0.38},waste:{name:"إدارة المخلفات",base:0.47}};
+const scenarioFactor={cautious:0.8,balanced:1,ambitious:1.15};
+function showSection(id){document.querySelectorAll("main section").forEach(s=>s.classList.toggle("hidden",s.id!==id));document.querySelectorAll("nav button").forEach(b=>b.classList.toggle("active",b.dataset.target===id));}
+document.querySelectorAll("nav button").forEach(b=>b.addEventListener("click",()=>showSection(b.dataset.target)));
+const level=document.getElementById("level");
+level.addEventListener("input",()=>document.getElementById("levelValue").textContent=level.value);
+document.getElementById("runSimulation").addEventListener("click",()=>{
+ const key=document.getElementById("sector").value, scenario=document.getElementById("scenario").value, amount=Number(level.value);
+ const score=Math.min(100,Math.round(amount*factors[key].base*scenarioFactor[scenario]));
+ const labels={cautious:"متحفظ",balanced:"متوازن",ambitious:"طموح"};
+ document.getElementById("result").innerHTML=`<b>نتيجة المحاكاة الافتراضية</b><br>القطاع: ${factors[key].name}<br>السيناريو: ${labels[scenario]}<br>مستوى التدخل: ${amount}%<br><b>مؤشر التحسن الافتراضي: ${score}%</b><div class="bar"><span style="width:${score}%"></span></div><p class="note">هذا المؤشر ناتج عن معادلة توضيحية داخل النموذج، ولا يمثل قياساً ميدانياً.</p>`;
+});
+</script>
+</body></html>
